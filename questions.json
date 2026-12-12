@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-12 15:45 UTC",
+  "builtAt": "2026-12-12 15:57 UTC",
   "cards": [
     {
       "id": "culture-religion-001",
@@ -1978,9 +1978,12 @@
       "sources": [
         "Washington State University",
         "Poore & Nemecek, 2018",
-        "Cassidy et al., 2013"
+        "Cassidy et al., 2013",
+        "Hao et al., 2026",
+        "Råberg et al., 2018",
+        "Cormack et al., 2003"
       ],
-      "takeaway": "Manure's nutrients come from the crops the animals ate, so animals pass nutrients on rather than creating them. A plant-based world would also need far fewer crops.",
+      "takeaway": "Manure's nutrients come from the crops the animals ate, so animals pass nutrients on rather than creating them. Most crop nitrogen already comes from synthetic fertiliser, not manure, and legumes, green manures and compost can supply more. A plant-based world would also need far fewer crops.",
       "replies": [
         {
           "strength": "strong",
@@ -1988,11 +1991,15 @@
         },
         {
           "strength": "strong",
+          "say": "Most crop fertiliser already isn't manure: synthetic fertiliser supplies over four times as much nitrogen, and legumes and compost can add more."
+        },
+        {
+          "strength": "support",
           "say": "A plant-based world would need about three-quarters less farmland, because over a third of crop calories now go to feeding animals."
         },
         {
           "strength": "support",
-          "say": "Farms without animals feed the soil with things like legumes, green manures and compost."
+          "say": "Farms without animals feed the soil by growing legumes and green manures, which take nitrogen from the air, and ploughing them back in."
         },
         {
           "strength": "avoid",
@@ -6996,30 +7003,30 @@
       "ask": "Someone says: “Crops need animal manure, so we need farm animals.” Which reply is strongest?",
       "answer": "Animals don't create nutrients: everything in manure comes from the crops they ate, so they pass nutrients on, minus losses.",
       "distractors": [
-        "Farms without animals feed the soil with things like legumes, green manures and compost.",
-        "Organic farms never use animal manure, so the argument doesn't apply to organic food at all.",
-        "We can just use synthetic fertiliser instead, which has no environmental downsides at all."
+        "A plant-based world would need about three-quarters less farmland, because over a third of crop calories now go to feeding animals.",
+        "Farms without animals feed the soil by growing legumes and green manures, which take nitrogen from the air, and ploughing them back in.",
+        "Organic farms never use animal manure, so the argument doesn't apply to organic food at all."
       ],
       "level": "core",
       "source": null,
       "sourceDistractors": [],
-      "explain": "Gets to the root of the argument with a university extension source. “Organic farms never use animal manure, so the argument doesn't apply to organic food at all.” is one to avoid: False: many organic farms use manure. “We can just use synthetic fertiliser instead, which has no environmental downsides at all.” is one to avoid: False: synthetic fertiliser has real environmental costs."
+      "explain": "Gets to the root of the argument with a university extension source. “Organic farms never use animal manure, so the argument doesn't apply to organic food at all.” is one to avoid: False: many organic farms use manure."
     },
     {
       "id": "response-planet-004-strong2",
       "card": "response-planet-004",
       "kind": "strongest",
       "ask": "Someone says: “Crops need animal manure, so we need farm animals.” Which reply is strongest?",
-      "answer": "A plant-based world would need about three-quarters less farmland, because over a third of crop calories now go to feeding animals.",
+      "answer": "Most crop fertiliser already isn't manure: synthetic fertiliser supplies over four times as much nitrogen, and legumes and compost can add more.",
       "distractors": [
+        "Farms without animals feed the soil by growing legumes and green manures, which take nitrogen from the air, and ploughing them back in.",
         "Organic farms never use animal manure, so the argument doesn't apply to organic food at all.",
-        "We can just use synthetic fertiliser instead, which has no environmental downsides at all.",
-        "Farms without animals feed the soil with things like legumes, green manures and compost."
+        "We can just use synthetic fertiliser instead, which has no environmental downsides at all."
       ],
       "level": "core",
       "source": null,
       "sourceDistractors": [],
-      "explain": "Shows the overall system would need fewer inputs, not more. “Organic farms never use animal manure, so the argument doesn't apply to organic food at all.” is one to avoid: False: many organic farms use manure. “We can just use synthetic fertiliser instead, which has no environmental downsides at all.” is one to avoid: False: synthetic fertiliser has real environmental costs."
+      "explain": "Answers where the nutrients would come from: global data show synthetic fertiliser far outweighs manure (Hao et al., 2026, preprint), and legumes fix nitrogen from the air. “Organic farms never use animal manure, so the argument doesn't apply to organic food at all.” is one to avoid: False: many organic farms use manure. “We can just use synthetic fertiliser instead, which has no environmental downsides at all.” is one to avoid: False: synthetic fertiliser has real environmental costs."
     },
     {
       "id": "response-planet-004-avoid1",
@@ -7029,8 +7036,8 @@
       "answer": "Organic farms never use animal manure, so the argument doesn't apply to organic food at all.",
       "distractors": [
         "Animals don't create nutrients: everything in manure comes from the crops they ate, so they pass nutrients on, minus losses.",
-        "A plant-based world would need about three-quarters less farmland, because over a third of crop calories now go to feeding animals.",
-        "Farms without animals feed the soil with things like legumes, green manures and compost."
+        "Most crop fertiliser already isn't manure: synthetic fertiliser supplies over four times as much nitrogen, and legumes and compost can add more.",
+        "A plant-based world would need about three-quarters less farmland, because over a third of crop calories now go to feeding animals."
       ],
       "level": "detail",
       "source": null,
@@ -7044,9 +7051,9 @@
       "ask": "Someone says: “Crops need animal manure, so we need farm animals.” Which reply would you avoid?",
       "answer": "We can just use synthetic fertiliser instead, which has no environmental downsides at all.",
       "distractors": [
+        "Most crop fertiliser already isn't manure: synthetic fertiliser supplies over four times as much nitrogen, and legumes and compost can add more.",
         "A plant-based world would need about three-quarters less farmland, because over a third of crop calories now go to feeding animals.",
-        "Farms without animals feed the soil with things like legumes, green manures and compost.",
-        "Animals don't create nutrients: everything in manure comes from the crops they ate, so they pass nutrients on, minus losses."
+        "Farms without animals feed the soil by growing legumes and green manures, which take nitrogen from the air, and ploughing them back in."
       ],
       "level": "detail",
       "source": null,
