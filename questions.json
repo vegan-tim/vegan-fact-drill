@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-11-28 13:13 UTC",
+  "builtAt": "2026-12-12 14:37 UTC",
   "cards": [
     {
       "id": "culture-religion-001",
@@ -12,7 +12,7 @@
         "culture/religion"
       ],
       "dataYear": 2022,
-      "lastChecked": "2026-11-15",
+      "lastChecked": "2026-12-12",
       "sources": [
         "Bevere (Sarx)",
         "Pope Francis, 2015",
@@ -251,7 +251,6 @@
       "lastChecked": "2026-11-15",
       "sources": [
         "Watanabe & Bito, 2017",
-        "González-Montaña et al., 2020",
         "British Dietetic Association (BDA), 2021"
       ],
       "takeaway": "Vitamin B12 is made only by bacteria and other microbes, not by plants or animals (Watanabe & Bito, 2017). Animals are a middle step: cattle and sheep get B12 from bacteria in their gut, which need cobalt to make it, and farmed animals are often given cobalt supplements for this reason (González-Montaña et al., 2020). Vegans go straight to the source: fortified foods at least twice a day, or a supplement of 10 micrograms daily or 2,000 micrograms weekly (British Dietetic Association, 2021).",
@@ -402,7 +401,6 @@
         "Wynes & Nicholas, 2017",
         "Scarborough et al., 2023",
         "Our World in Data, 2024",
-        "Gössling & Humpe, 2020",
         "Poore & Nemecek, 2018"
       ],
       "takeaway": "For one person, going vegan saves roughly 0.8–0.9 tonnes of CO₂eq a year: one of the highest-impact changes an individual can make, about four times more than recycling. Giving up a car (about 2 tonnes) or one long-haul return flight (about 1.7 tonnes) saves more (Ivanova et al., 2020).  For the world, the picture reverses. Only about 11% of people fly in a year, and aviation causes about 2.5% of global CO₂ emissions. Everyone eats, and the food system causes about a third of all emissions. If everyone went plant-based, the saving would be around 6 to 7 times what we'd save if all flying stopped. 🧮",
@@ -1032,6 +1030,96 @@
       "source": null,
       "sourceDistractors": [],
       "explain": "The risen Jesus eats a piece of fish. Don't claim Jesus was vegetarian; the case rests on creation, the coming kingdom and the rejection of cruelty."
+    },
+    {
+      "id": "culture-religion-001-q9",
+      "card": "culture-religion-001",
+      "ask": "In Genesis 1, humans are given 'dominion' over the animals. What does God give them as food in the very next verses?",
+      "answer": "Plants only",
+      "distractors": [
+        "Any animal they choose",
+        "Clean animals only",
+        "Fish and birds only"
+      ],
+      "level": "core",
+      "source": null,
+      "sourceDistractors": [],
+      "explain": "Genesis 1:26–28 gives dominion; verses 29–30 give only plants as food. So dominion, as first given, did not include killing animals for food. Pope Francis reads it as 'responsible stewardship'."
+    },
+    {
+      "id": "culture-religion-001-q10",
+      "card": "culture-religion-001",
+      "ask": "In Deuteronomy 5:13–14, which commandment is extended to oxen, donkeys and other livestock?",
+      "answer": "The Sabbath rest",
+      "distractors": [
+        "The Passover meal",
+        "The Day of Atonement",
+        "The harvest offering"
+      ],
+      "level": "detail",
+      "source": null,
+      "sourceDistractors": [],
+      "explain": "The Sabbath rest covers working animals as well as people: God's law protects animals too."
+    },
+    {
+      "id": "culture-religion-001-q11",
+      "card": "culture-religion-001",
+      "ask": "In Luke 12:6, Jesus says that not one of which animals is forgotten before God?",
+      "answer": "Sparrows",
+      "distractors": [
+        "Lambs",
+        "Doves",
+        "Fish"
+      ],
+      "level": "detail",
+      "source": null,
+      "sourceDistractors": [],
+      "explain": "Sparrows, sold five for two pennies. Pope Francis cites this in Laudato Si' to say every creature matters to God."
+    },
+    {
+      "id": "culture-religion-001-q12",
+      "card": "culture-religion-001",
+      "ask": "According to Proverbs 12:10, how do the righteous treat their animals?",
+      "answer": "They care for their animals' needs",
+      "distractors": [
+        "They offer them as sacrifices",
+        "They rule them as they wish",
+        "They release them into the wild"
+      ],
+      "level": "detail",
+      "source": null,
+      "sourceDistractors": [],
+      "explain": "'The righteous care for the needs of their animals, but the kindest acts of the wicked are cruel' (NIV). Kindness to animals is a mark of righteousness."
+    },
+    {
+      "id": "culture-religion-001-q13",
+      "card": "culture-religion-001",
+      "ask": "Which passage, often raised against Christian veganism, warns against those who order people to abstain from certain foods?",
+      "answer": "1 Timothy 4:3–4",
+      "distractors": [
+        "Genesis 1:29–30",
+        "Isaiah 11:6–9",
+        "Deuteronomy 5:13–14"
+      ],
+      "level": "detail",
+      "source": null,
+      "sourceDistractors": [],
+      "explain": "It says everything God created is good if received with thanks. That's why the case is that scripture supports plant-based eating, not that it requires it."
+    },
+    {
+      "id": "culture-religion-001-q14",
+      "card": "culture-religion-001",
+      "ask": "In Romans 14, how does Paul treat the choice between eating meat and eating only vegetables?",
+      "answer": "As a matter of conscience",
+      "distractors": [
+        "As a sin to eat meat",
+        "As a sin to avoid meat",
+        "As a rule for priests only"
+      ],
+      "level": "detail",
+      "source": null,
+      "sourceDistractors": [],
+      "explain": "Neither side should judge the other. That protects the vegetable-eater from judgement too, so present veganism as a faithful choice, not a rule others are breaking."
     },
     {
       "id": "culture-traditions-001-q1",
