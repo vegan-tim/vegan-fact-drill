@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-12 15:42 UTC",
+  "builtAt": "2026-12-12 15:45 UTC",
   "cards": [
     {
       "id": "culture-religion-001",
@@ -307,6 +307,7 @@
       "sources": [
         "Van Boeckel et al., 2019",
         "GRAM Project, 2024",
+        "Merck Veterinary Manual",
         "World Organisation for Animal Health (WOAH), 2023"
       ],
       "takeaway": "An estimated 73% of all antimicrobials sold worldwide are used in animals raised for food (Van Boeckel et al., 2019). Resistance in farm animals is rising fast: in low- and middle-income countries, the share of antibiotics that fail more than half the time nearly tripled in chickens and pigs between 2000 and 2018. Antibiotic-resistant infections directly killed 1.14 million people in 2021 and are forecast to kill 39 million between 2025 and 2050 (GRAM Project, 2024).",
@@ -1166,11 +1167,11 @@
         "Poore & Nemecek, 2018",
         "Fischer & Lamey, 2018"
       ],
-      "takeaway": "Farm animals eat crops too: 36% of the world's crop calories go to animal feed. So plant-based diets need less cropland and cause fewer field deaths, not more. And unlike slaughter, field deaths can be designed out.",
+      "takeaway": "Farm animals eat crops too: 36% of the world's crop calories go to animal feed, and only about 12% of those calories come back as meat, dairy and eggs. So plant-based diets need less cropland and cause fewer field deaths, not more. And unlike slaughter, field deaths can be designed out.",
       "replies": [
         {
           "strength": "strong",
-          "say": "Animal farming needs more crops: over a third of crop calories feed animals, so plant-based diets mean fewer field deaths."
+          "say": "Animals turn only about 12% of the crop calories they eat into food for us, so feeding people through animals needs far more crops, and causes more field deaths."
         },
         {
           "strength": "strong",
@@ -1586,7 +1587,8 @@
         "British Dietetic Association (BDA), 2021",
         "Academy of Nutrition and Dietetics, 2025",
         "Hevia-Larraín et al., 2021",
-        "Our World in Data, 2021"
+        "Our World in Data, 2021",
+        "Springmann et al., 2021"
       ],
       "takeaway": "From beans, lentils, chickpeas, tofu, tempeh, nuts, seeds and grains. Dietitians agree a well-planned plant-based diet meets protein needs, and trials show the same muscle gains.",
       "replies": [
@@ -1601,6 +1603,10 @@
         {
           "strength": "support",
           "say": "Farm animals get their protein from plants too: most of the world's soy is fed to them."
+        },
+        {
+          "strength": "support",
+          "say": "Beans, lentils and tofu are cheap: a study found vegan diets cut food costs by up to a third in rich countries."
         },
         {
           "strength": "avoid",
@@ -1672,11 +1678,11 @@
         "NHS",
         "British Dietetic Association (BDA), 2021"
       ],
-      "takeaway": "The one essential supplement is vitamin B12. It's made by bacteria, not animals, and farmed animals are often supplemented too. The NHS advises everyone in the UK to consider vitamin D in winter, vegan or not.",
+      "takeaway": "Vitamin B12 is the only nutrient dietitians say you can't get from plant foods, so it's the one essential supplement (or fortified food). It's made by bacteria, not animals, and farmed animals are often supplemented too. The NHS advises everyone in the UK to consider vitamin D in winter, vegan or not.",
       "replies": [
         {
           "strength": "strong",
-          "say": "B12 is made by bacteria, not animals. Farmed cattle and sheep are often given cobalt so their gut bacteria can make it."
+          "say": "B12 is the only nutrient you can't get from plants. It's made by bacteria, and farmed cattle and sheep are often given cobalt so their gut bacteria can make it."
         },
         {
           "strength": "strong",
@@ -1813,6 +1819,10 @@
         },
         {
           "strength": "support",
+          "say": "Unlike other animals, we can think about our choices and choose compassion when we have alternatives. That's what sets us apart."
+        },
+        {
+          "strength": "support",
           "say": "We kill about 88 billion land animals a year, almost all bred for it. Predators hunt to survive; we have alternatives."
         },
         {
@@ -1924,6 +1934,7 @@
       "lastChecked": "2026-12-12",
       "sources": [
         "Morris, 2002",
+        "Knight et al., 2023",
         "Packer & Pusey, 1984",
         "British Dietetic Association (BDA), 2021"
       ],
@@ -1931,7 +1942,7 @@
       "replies": [
         {
           "strength": "strong",
-          "say": "Lions need nutrients like taurine that they can only get from meat. Humans can be healthy on plants."
+          "say": "Lions have no choice: in the wild, they can only get nutrients like taurine from meat. Humans can be healthy on plants."
         },
         {
           "strength": "strong",
@@ -2338,6 +2349,7 @@
       "sources": [
         "Springmann et al., 2021",
         "Pew Research Center, 2021",
+        "Faunalytics",
         "Gallup, 2018"
       ],
       "takeaway": "Basic vegan food is among the cheapest there is: an Oxford study found vegan diets cut food costs by up to a third in rich countries. And most vegetarians in the world are in India, not the West.",
@@ -2361,6 +2373,10 @@
         {
           "strength": "avoid",
           "say": "Anyone can afford to eat vegan easily, so access problems are just excuses."
+        },
+        {
+          "strength": "avoid",
+          "say": "In the US, 8% of Black Americans are vegan, the highest of any group, so veganism can't be a white thing."
         }
       ]
     },
@@ -4006,7 +4022,7 @@
         "UN Environment Programme (UNEP), 2020",
         "Mena et al., 2016"
       ],
-      "explain": "The World Organisation for Animal Health's 2023 report: 41 of 157 countries. Global use in animals fell 13% between 2017 and 2019."
+      "explain": "The World Organisation for Animal Health's 2023 report: 41 of 157 countries. Low doses in feed change gut bacteria and suppress low-level infections, so animals turn more feed into growth (Merck Veterinary Manual). Global use in animals fell 13% between 2017 and 2019."
     },
     {
       "id": "health-pandemics-antibiotics-002-q6",
@@ -5762,7 +5778,7 @@
       "card": "response-animals-002",
       "kind": "strongest",
       "ask": "Someone says: “Vegans kill animals too, through crop deaths.” Which reply is strongest?",
-      "answer": "Animal farming needs more crops: over a third of crop calories feed animals, so plant-based diets mean fewer field deaths.",
+      "answer": "Animals turn only about 12% of the crop calories they eat into food for us, so feeding people through animals needs far more crops, and causes more field deaths.",
       "distractors": [
         "Field deaths are accidental and can be reduced; in animal farming, killing is the purpose.",
         "No animals die at all to produce vegan food.",
@@ -5796,7 +5812,7 @@
       "ask": "Someone says: “Vegans kill animals too, through crop deaths.” Which reply would you avoid?",
       "answer": "No animals die at all to produce vegan food.",
       "distractors": [
-        "Animal farming needs more crops: over a third of crop calories feed animals, so plant-based diets mean fewer field deaths.",
+        "Animals turn only about 12% of the crop calories they eat into food for us, so feeding people through animals needs far more crops, and causes more field deaths.",
         "The best-known field death estimate has been judged 'clearly too high': many animals counted had just moved away.",
         "Field deaths are accidental and can be reduced; in animal farming, killing is the purpose."
       ],
@@ -5814,7 +5830,7 @@
       "distractors": [
         "The best-known field death estimate has been judged 'clearly too high': many animals counted had just moved away.",
         "Field deaths are accidental and can be reduced; in animal farming, killing is the purpose.",
-        "Animal farming needs more crops: over a third of crop calories feed animals, so plant-based diets mean fewer field deaths."
+        "Animals turn only about 12% of the crop calories they eat into food for us, so feeding people through animals needs far more crops, and causes more field deaths."
       ],
       "level": "detail",
       "source": null,
@@ -6405,13 +6421,13 @@
       "answer": "Dietitians agree a well-planned plant-based diet meets protein needs, from beans, lentils, tofu, nuts and seeds.",
       "distractors": [
         "Farm animals get their protein from plants too: most of the world's soy is fed to them.",
-        "Plants actually have more protein than meat, gram for gram, so vegans get far more protein.",
-        "Nobody in a rich country has ever been short of protein, so the question is just silly."
+        "Beans, lentils and tofu are cheap: a study found vegan diets cut food costs by up to a third in rich countries.",
+        "Plants actually have more protein than meat, gram for gram, so vegans get far more protein."
       ],
       "level": "core",
       "source": null,
       "sourceDistractors": [],
-      "explain": "Cites the British Dietetic Association and the US Academy of Nutrition and Dietetics. “Plants actually have more protein than meat, gram for gram, so vegans get far more protein.” is one to avoid: False for most plant foods, and easy to rebut. “Nobody in a rich country has ever been short of protein, so the question is just silly.” is one to avoid: Unsourced, overstated and dismissive."
+      "explain": "Cites the British Dietetic Association and the US Academy of Nutrition and Dietetics. “Plants actually have more protein than meat, gram for gram, so vegans get far more protein.” is one to avoid: False for most plant foods, and easy to rebut."
     },
     {
       "id": "response-health-001-strong2",
@@ -6420,9 +6436,9 @@
       "ask": "Someone says: “Where do you get your protein?” Which reply is strongest?",
       "answer": "A weight-training trial found vegans gained the same muscle and strength as meat eaters on the same protein intake.",
       "distractors": [
+        "Beans, lentils and tofu are cheap: a study found vegan diets cut food costs by up to a third in rich countries.",
         "Plants actually have more protein than meat, gram for gram, so vegans get far more protein.",
-        "Nobody in a rich country has ever been short of protein, so the question is just silly.",
-        "Farm animals get their protein from plants too: most of the world's soy is fed to them."
+        "Nobody in a rich country has ever been short of protein, so the question is just silly."
       ],
       "level": "core",
       "source": null,
@@ -6454,7 +6470,7 @@
       "distractors": [
         "A weight-training trial found vegans gained the same muscle and strength as meat eaters on the same protein intake.",
         "Farm animals get their protein from plants too: most of the world's soy is fed to them.",
-        "Dietitians agree a well-planned plant-based diet meets protein needs, from beans, lentils, tofu, nuts and seeds."
+        "Beans, lentils and tofu are cheap: a study found vegan diets cut food costs by up to a third in rich countries."
       ],
       "level": "detail",
       "source": null,
@@ -6530,7 +6546,7 @@
       "card": "response-health-002",
       "kind": "strongest",
       "ask": "Someone says: “You need loads of supplements to survive as a vegan.” Which reply is strongest?",
-      "answer": "B12 is made by bacteria, not animals. Farmed cattle and sheep are often given cobalt so their gut bacteria can make it.",
+      "answer": "B12 is the only nutrient you can't get from plants. It's made by bacteria, and farmed cattle and sheep are often given cobalt so their gut bacteria can make it.",
       "distractors": [
         "'Loads' is an exaggeration: the main one is B12, and many nutrients come in fortified foods like plant milks.",
         "Vegans don't need any supplements at all if they eat a varied diet.",
@@ -6564,7 +6580,7 @@
       "ask": "Someone says: “You need loads of supplements to survive as a vegan.” Which reply would you avoid?",
       "answer": "Vegans don't need any supplements at all if they eat a varied diet.",
       "distractors": [
-        "B12 is made by bacteria, not animals. Farmed cattle and sheep are often given cobalt so their gut bacteria can make it.",
+        "B12 is the only nutrient you can't get from plants. It's made by bacteria, and farmed cattle and sheep are often given cobalt so their gut bacteria can make it.",
         "The NHS advises everyone to consider vitamin D in autumn and winter, whatever they eat.",
         "'Loads' is an exaggeration: the main one is B12, and many nutrients come in fortified foods like plant milks."
       ],
@@ -6582,7 +6598,7 @@
       "distractors": [
         "The NHS advises everyone to consider vitamin D in autumn and winter, whatever they eat.",
         "'Loads' is an exaggeration: the main one is B12, and many nutrients come in fortified foods like plant milks.",
-        "B12 is made by bacteria, not animals. Farmed cattle and sheep are often given cobalt so their gut bacteria can make it."
+        "B12 is the only nutrient you can't get from plants. It's made by bacteria, and farmed cattle and sheep are often given cobalt so their gut bacteria can make it."
       ],
       "level": "detail",
       "source": null,
@@ -6724,14 +6740,14 @@
       "ask": "Someone says: “But it's natural, it's the circle of life.” Which reply is strongest?",
       "answer": "About three-quarters of farmed animals live on factory farms. Industrial farming isn't a natural circle of life.",
       "distractors": [
+        "Unlike other animals, we can think about our choices and choose compassion when we have alternatives. That's what sets us apart.",
         "We kill about 88 billion land animals a year, almost all bred for it. Predators hunt to survive; we have alternatives.",
-        "Eating meat is completely unnatural for humans, so the argument doesn't even work.",
-        "Our ancestors never ate meat, so it isn't part of any natural human circle of life."
+        "Eating meat is completely unnatural for humans, so the argument doesn't even work."
       ],
       "level": "core",
       "source": null,
       "sourceDistractors": [],
-      "explain": "Uses Our World in Data to show modern farming isn't 'natural'. “Eating meat is completely unnatural for humans, so the argument doesn't even work.” is one to avoid: False: humans are omnivores. “Our ancestors never ate meat, so it isn't part of any natural human circle of life.” is one to avoid: False: our ancestors did eat meat."
+      "explain": "Uses Our World in Data to show modern farming isn't 'natural'. “Eating meat is completely unnatural for humans, so the argument doesn't even work.” is one to avoid: False: humans are omnivores."
     },
     {
       "id": "response-nature-002-strong2",
@@ -6740,9 +6756,9 @@
       "ask": "Someone says: “But it's natural, it's the circle of life.” Which reply is strongest?",
       "answer": "Lots of natural things, like disease, aren't good, and lots of good things, like medicine, aren't natural.",
       "distractors": [
+        "We kill about 88 billion land animals a year, almost all bred for it. Predators hunt to survive; we have alternatives.",
         "Eating meat is completely unnatural for humans, so the argument doesn't even work.",
-        "Our ancestors never ate meat, so it isn't part of any natural human circle of life.",
-        "We kill about 88 billion land animals a year, almost all bred for it. Predators hunt to survive; we have alternatives."
+        "Our ancestors never ate meat, so it isn't part of any natural human circle of life."
       ],
       "level": "core",
       "source": null,
@@ -6758,7 +6774,7 @@
       "distractors": [
         "About three-quarters of farmed animals live on factory farms. Industrial farming isn't a natural circle of life.",
         "Lots of natural things, like disease, aren't good, and lots of good things, like medicine, aren't natural.",
-        "We kill about 88 billion land animals a year, almost all bred for it. Predators hunt to survive; we have alternatives."
+        "Unlike other animals, we can think about our choices and choose compassion when we have alternatives. That's what sets us apart."
       ],
       "level": "detail",
       "source": null,
@@ -6773,8 +6789,8 @@
       "answer": "Our ancestors never ate meat, so it isn't part of any natural human circle of life.",
       "distractors": [
         "Lots of natural things, like disease, aren't good, and lots of good things, like medicine, aren't natural.",
-        "We kill about 88 billion land animals a year, almost all bred for it. Predators hunt to survive; we have alternatives.",
-        "About three-quarters of farmed animals live on factory farms. Industrial farming isn't a natural circle of life."
+        "Unlike other animals, we can think about our choices and choose compassion when we have alternatives. That's what sets us apart.",
+        "We kill about 88 billion land animals a year, almost all bred for it. Predators hunt to survive; we have alternatives."
       ],
       "level": "detail",
       "source": null,
@@ -6914,7 +6930,7 @@
       "card": "response-nature-003",
       "kind": "strongest",
       "ask": "Someone says: “What about lions? They hunt for food.” Which reply is strongest?",
-      "answer": "Lions need nutrients like taurine that they can only get from meat. Humans can be healthy on plants.",
+      "answer": "Lions have no choice: in the wild, they can only get nutrients like taurine from meat. Humans can be healthy on plants.",
       "distractors": [
         "Lions hunt wild prey to survive. They don't breed billions of animals in factory farms.",
         "Lions are just stupid animals, so it's a silly question to even ask.",
@@ -6923,7 +6939,7 @@
       "level": "core",
       "source": null,
       "sourceDistractors": [],
-      "explain": "Shows the key difference using a source on cat nutrition and the BDA. “Lions are just stupid animals, so it's a silly question to even ask.” is one to avoid: Mocking a sincere question loses the person. “Even lions could live on plants if they had to, so the comparison doesn't work.” is one to avoid: False: lions are obligate carnivores."
+      "explain": "Shows the key difference using a source on cat nutrition and the BDA. “Lions are just stupid animals, so it's a silly question to even ask.” is one to avoid: Mocking a sincere question loses the person. “Even lions could live on plants if they had to, so the comparison doesn't work.” is one to avoid: False in the wild: lions are obligate carnivores and can only get nutrients like taurine from prey."
     },
     {
       "id": "response-nature-003-strong2",
@@ -6939,7 +6955,7 @@
       "level": "core",
       "source": null,
       "sourceDistractors": [],
-      "explain": "Shows why animal behaviour isn't a guide for humans. “Lions are just stupid animals, so it's a silly question to even ask.” is one to avoid: Mocking a sincere question loses the person. “Even lions could live on plants if they had to, so the comparison doesn't work.” is one to avoid: False: lions are obligate carnivores."
+      "explain": "Shows why animal behaviour isn't a guide for humans. “Lions are just stupid animals, so it's a silly question to even ask.” is one to avoid: Mocking a sincere question loses the person. “Even lions could live on plants if they had to, so the comparison doesn't work.” is one to avoid: False in the wild: lions are obligate carnivores and can only get nutrients like taurine from prey."
     },
     {
       "id": "response-nature-003-avoid1",
@@ -6948,7 +6964,7 @@
       "ask": "Someone says: “What about lions? They hunt for food.” Which reply would you avoid?",
       "answer": "Lions are just stupid animals, so it's a silly question to even ask.",
       "distractors": [
-        "Lions need nutrients like taurine that they can only get from meat. Humans can be healthy on plants.",
+        "Lions have no choice: in the wild, they can only get nutrients like taurine from meat. Humans can be healthy on plants.",
         "Male lions kill other lions' cubs when they take over a pride. We don't take lions as moral models.",
         "Lions hunt wild prey to survive. They don't breed billions of animals in factory farms."
       ],
@@ -6966,12 +6982,12 @@
       "distractors": [
         "Male lions kill other lions' cubs when they take over a pride. We don't take lions as moral models.",
         "Lions hunt wild prey to survive. They don't breed billions of animals in factory farms.",
-        "Lions need nutrients like taurine that they can only get from meat. Humans can be healthy on plants."
+        "Lions have no choice: in the wild, they can only get nutrients like taurine from meat. Humans can be healthy on plants."
       ],
       "level": "detail",
       "source": null,
       "sourceDistractors": [],
-      "explain": "Avoid this one. False: lions are obligate carnivores."
+      "explain": "Avoid this one. False in the wild: lions are obligate carnivores and can only get nutrients like taurine from prey."
     },
     {
       "id": "response-planet-004-strong1",
@@ -7574,12 +7590,12 @@
       "distractors": [
         "Veganism is always cheaper than eating meat, whatever you buy.",
         "Anyone can afford to eat vegan easily, so access problems are just excuses.",
-        "India, China, Ethiopia and Jamaica all have long plant-based food traditions."
+        "In the US, 8% of Black Americans are vegan, the highest of any group, so veganism can't be a white thing."
       ],
       "level": "core",
       "source": null,
       "sourceDistractors": [],
-      "explain": "Answers the 'white middle-class' claim with a large survey (Pew). “Veganism is always cheaper than eating meat, whatever you buy.” is one to avoid: False: meat substitutes and speciality products can cost more. “Anyone can afford to eat vegan easily, so access problems are just excuses.” is one to avoid: Dismisses real access problems."
+      "explain": "Answers the 'white middle-class' claim with a large survey (Pew). “Veganism is always cheaper than eating meat, whatever you buy.” is one to avoid: False: meat substitutes and speciality products can cost more. “Anyone can afford to eat vegan easily, so access problems are just excuses.” is one to avoid: Dismisses real access problems. “In the US, 8% of Black Americans are vegan, the highest of any group, so veganism can't be a white thing.” is one to avoid: The figure comes from 4 of 130 people in a 2016 survey; Pew didn't publish it because the sample was too small (Faunalytics)."
     },
     {
       "id": "response-society-001-avoid1",
@@ -7612,6 +7628,22 @@
       "source": null,
       "sourceDistractors": [],
       "explain": "Avoid this one. Dismisses real access problems."
+    },
+    {
+      "id": "response-society-001-avoid3",
+      "card": "response-society-001",
+      "kind": "avoid",
+      "ask": "Someone says: “Veganism is elitist, expensive, a white middle-class thing.” Which reply would you avoid?",
+      "answer": "In the US, 8% of Black Americans are vegan, the highest of any group, so veganism can't be a white thing.",
+      "distractors": [
+        "India, China, Ethiopia and Jamaica all have long plant-based food traditions.",
+        "In rich countries, a study found vegan diets were the cheapest healthy, sustainable option, cutting food costs by up to a third.",
+        "Most of the world's vegetarians aren't Western: about 39% of Indian adults say they're vegetarian."
+      ],
+      "level": "detail",
+      "source": null,
+      "sourceDistractors": [],
+      "explain": "Avoid this one. The figure comes from 4 of 130 people in a 2016 survey; Pew didn't publish it because the sample was too small (Faunalytics)."
     },
     {
       "id": "response-society-009-strong1",
