@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-12 15:57 UTC",
+  "builtAt": "2026-12-13 13:27 UTC",
   "cards": [
     {
       "id": "culture-religion-001",
@@ -312,6 +312,73 @@
       ],
       "takeaway": "An estimated 73% of all antimicrobials sold worldwide are used in animals raised for food (Van Boeckel et al., 2019). Resistance in farm animals is rising fast: in low- and middle-income countries, the share of antibiotics that fail more than half the time nearly tripled in chickens and pigs between 2000 and 2018. Antibiotic-resistant infections directly killed 1.14 million people in 2021 and are forecast to kill 39 million between 2025 and 2050 (GRAM Project, 2024).",
       "sayIt": "\"Nearly three-quarters of the world's antibiotics are used on farm animals, not people. Resistant infections already kill over a million people a year, and overuse on farms is one of the things driving resistance.\""
+    },
+    {
+      "id": "planet-bio-001",
+      "title": "Animal farming and biodiversity loss",
+      "type": "fact",
+      "category": "Planet",
+      "categoryIcon": "🌍",
+      "subcategory": "Biodiversity",
+      "subcategoryIcon": "🦋",
+      "tags": [
+        "planet/biodiversity"
+      ],
+      "dataYear": 2021,
+      "lastChecked": "2026-12-13",
+      "sources": [
+        "Intergovernmental Science-Policy Platform on Biodiversity and Ecosystem Services (IPBES), 2019",
+        "Chatham House, 2021",
+        "Williams et al., 2021",
+        "Our World in Data, 2019",
+        "Pendrill et al., 2019",
+        "Greenspoon et al., 2023",
+        "Bar-On et al., 2018",
+        "Our World in Data",
+        "Poore & Nemecek, 2018",
+        "Diaz & Rosenberg, 2008",
+        "UN Food and Agriculture Organization (FAO), 2023",
+        "UN Food and Agriculture Organization (FAO), 2022",
+        "Mood & Brooke, 2024",
+        "UN Food and Agriculture Organization (FAO), 2024"
+      ],
+      "takeaway": "Farming is the biggest driver of biodiversity loss, and most of the land involved is used for animals. Agriculture is the identified threat to 86% of species at risk of extinction (Chatham House, 2021), mainly by turning wild habitat into farmland, and livestock use about 80% of farmland (Our World in Data, 2019). Today, farmed mammals weigh about 30 times as much as all wild land mammals (Greenspoon et al., 2023).",
+      "sayIt": "\"The biggest threat to wildlife is losing habitat to farming, and most farmland is used for animals. The cows, pigs and other mammals we farm now weigh about 30 times as much as every wild land mammal on Earth put together.\"",
+      "charts": [
+        {
+          "title": "Weight of the world's mammals",
+          "unit": "million tonnes",
+          "source": "Greenspoon et al., 2023",
+          "relativeTo": "",
+          "note": "Farmed mammals includes a small share of pets (dogs are about 20 million tonnes). Cattle alone are 420 million tonnes.",
+          "bars": [
+            {
+              "label": "Farmed mammals",
+              "value": 630,
+              "text": "630 Mt",
+              "kind": "animal"
+            },
+            {
+              "label": "Humans",
+              "value": 390,
+              "text": "390 Mt",
+              "kind": "other"
+            },
+            {
+              "label": "Wild sea mammals",
+              "value": 40,
+              "text": "40 Mt",
+              "kind": "plant"
+            },
+            {
+              "label": "Wild land mammals",
+              "value": 20,
+              "text": "20 Mt",
+              "kind": "plant"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "planet-emissions-001",
@@ -4045,6 +4112,158 @@
       "source": null,
       "sourceDistractors": [],
       "explain": "Overuse in human medicine is a major cause too. Say farm overuse is 'one of the drivers' of resistance."
+    },
+    {
+      "id": "planet-bio-001-q1",
+      "card": "planet-bio-001",
+      "ask": "Farmed mammals (mostly cattle and pigs) weigh about how many times as much as all the world's wild land mammals?",
+      "answer": "About 30 times",
+      "distractors": [
+        "About the same",
+        "About 3 times",
+        "About 300 times"
+      ],
+      "level": "core",
+      "source": "Greenspoon et al., 2023",
+      "sourceDistractors": [
+        "Intergovernmental Science-Policy Platform on Biodiversity and Ecosystem Services (IPBES), 2019",
+        "Poore & Nemecek, 2018",
+        "UN Food and Agriculture Organization (FAO), 2023"
+      ],
+      "explain": "About 630 million tonnes of domesticated mammals against about 20 million tonnes of wild land mammals. Cattle alone weigh 420 million tonnes."
+    },
+    {
+      "id": "planet-bio-001-q2",
+      "card": "planet-bio-001",
+      "ask": "Agriculture is an identified threat to roughly what share of the species at risk of extinction?",
+      "answer": "86%",
+      "distractors": [
+        "16%",
+        "36%",
+        "56%"
+      ],
+      "level": "core",
+      "source": "Chatham House, 2021",
+      "sourceDistractors": [
+        "Williams et al., 2021",
+        "Diaz & Rosenberg, 2008",
+        "Bar-On et al., 2018"
+      ],
+      "explain": "24,000 of the 28,000 species at risk of extinction. That's agriculture as a whole, crops included, but livestock use about 80% of farmland."
+    },
+    {
+      "id": "planet-bio-001-q3",
+      "card": "planet-bio-001",
+      "ask": "According to the global biodiversity assessment by IPBES, what is the biggest direct driver of nature loss?",
+      "answer": "Changes in land and sea use",
+      "distractors": [
+        "Climate change",
+        "Pollution",
+        "Invasive species"
+      ],
+      "level": "core",
+      "source": "Intergovernmental Science-Policy Platform on Biodiversity and Ecosystem Services (IPBES), 2019",
+      "sourceDistractors": [
+        "Chatham House, 2021",
+        "Greenspoon et al., 2023",
+        "UN Food and Agriculture Organization (FAO), 2024"
+      ],
+      "explain": "The Intergovernmental Science-Policy Platform on Biodiversity and Ecosystem Services ranked the drivers: land and sea use change, then direct exploitation (such as fishing), climate change, pollution and invasive species."
+    },
+    {
+      "id": "planet-bio-001-q4",
+      "card": "planet-bio-001",
+      "ask": "By weight, what share of the world's birds are chickens and other farmed poultry?",
+      "answer": "About 70%",
+      "distractors": [
+        "About 10%",
+        "About 30%",
+        "About 50%"
+      ],
+      "level": "detail",
+      "source": "Bar-On et al., 2018",
+      "sourceDistractors": [
+        "Mood & Brooke, 2024",
+        "Pendrill et al., 2019",
+        "Intergovernmental Science-Policy Platform on Biodiversity and Ecosystem Services (IPBES), 2019"
+      ],
+      "explain": "Farmed poultry make up about 70% of bird biomass, wild birds about 30%."
+    },
+    {
+      "id": "planet-bio-001-q5",
+      "card": "planet-bio-001",
+      "ask": "Roughly how many coastal 'dead zones', caused largely by fertiliser runoff, had been reported worldwide by 2008?",
+      "answer": "Over 400",
+      "distractors": [
+        "About 10",
+        "About 40",
+        "Over 4,000"
+      ],
+      "level": "detail",
+      "source": "Diaz & Rosenberg, 2008",
+      "sourceDistractors": [
+        "Greenspoon et al., 2023",
+        "Chatham House, 2021",
+        "UN Food and Agriculture Organization (FAO), 2022"
+      ],
+      "explain": "More than 400 systems covering over 245,000 km². Causes include fertiliser runoff from farming, sewage and fossil fuel burning."
+    },
+    {
+      "id": "planet-bio-001-q6",
+      "card": "planet-bio-001",
+      "ask": "If animal products were removed from diets, by how much would food's nutrient pollution of water (eutrophication) fall?",
+      "answer": "About half",
+      "distractors": [
+        "About 5%",
+        "About 20%",
+        "About 90%"
+      ],
+      "level": "detail",
+      "source": "Poore & Nemecek, 2018",
+      "sourceDistractors": [
+        "Diaz & Rosenberg, 2008",
+        "Intergovernmental Science-Policy Platform on Biodiversity and Ecosystem Services (IPBES), 2019",
+        "Williams et al., 2021"
+      ],
+      "explain": "Poore & Nemecek estimate a 49% cut (range 37–56%)."
+    },
+    {
+      "id": "planet-bio-001-q7",
+      "card": "planet-bio-001",
+      "ask": "In 2020, where did most of the world's fishmeal go?",
+      "answer": "Feed for farmed fish",
+      "distractors": [
+        "Feed for pigs",
+        "Feed for chickens",
+        "Pet food"
+      ],
+      "level": "detail",
+      "source": "UN Food and Agriculture Organization (FAO), 2022",
+      "sourceDistractors": [
+        "Bar-On et al., 2018",
+        "Chatham House, 2021",
+        "Mood & Brooke, 2024"
+      ],
+      "explain": "About 86% went to aquaculture, 9% to pigs, 1% to poultry and 4% to other uses, mainly pet food."
+    },
+    {
+      "id": "planet-bio-001-q8",
+      "card": "planet-bio-001",
+      "ask": "What share of land vertebrate species are projected to lose some habitat to farm expansion by 2050?",
+      "answer": "About 88%",
+      "distractors": [
+        "About 8%",
+        "About 28%",
+        "About 48%"
+      ],
+      "level": "detail",
+      "source": "Williams et al., 2021",
+      "sourceDistractors": [
+        "Greenspoon et al., 2023",
+        "UN Food and Agriculture Organization (FAO), 2024",
+        "Diaz & Rosenberg, 2008"
+      ],
+      "explain": "Of 19,859 species modelled, 87.7% lose habitat and 1,280 lose at least a quarter of it. The authors say changes to how, where and what food is produced could prevent almost all of these losses."
     },
     {
       "id": "planet-emissions-001-q1",
