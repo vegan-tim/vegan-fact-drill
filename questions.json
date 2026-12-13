@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-13 13:35 UTC",
+  "builtAt": "2026-12-13 14:00 UTC",
   "cards": [
     {
       "id": "culture-religion-001",
@@ -169,6 +169,67 @@
       ],
       "takeaway": "An estimated three-quarters (74%) of the world's farmed land animals live on factory farms: about 23 billion animals at any one time. Including farmed fish, it's about 94%. In the United States, over 99% of farmed animals are factory-farmed (Our World in Data, 2023, from Sentience Institute estimates).",
       "sayIt": "\"Most farm animals don't live on the farms people picture. About three-quarters of the world's farmed land animals are on factory farms, and in the US it's over 99%.\""
+    },
+    {
+      "id": "ethics-farming-practices-005",
+      "title": "The life cycle of a dairy cow",
+      "type": "fact",
+      "category": "Ethics",
+      "categoryIcon": "🐾",
+      "subcategory": "Farming practices",
+      "subcategoryIcon": "🏭",
+      "tags": [
+        "ethics/farming-practices"
+      ],
+      "dataYear": 2024,
+      "lastChecked": "2026-12-13",
+      "sources": [
+        "MSD Veterinary Manual",
+        "UK Agriculture and Horticulture Development Board (AHDB), 2025",
+        "Wynnstay",
+        "PLOS ONE, 2018",
+        "UK Agriculture and Horticulture Development Board (AHDB), FAS",
+        "Animal (journal), 2022",
+        "UK Agriculture and Horticulture Development Board (AHDB), 2025",
+        "DairyNZ, 2021",
+        "Farmers Weekly",
+        "UK Agriculture and Horticulture Development Board (AHDB), 2023",
+        "UK Agriculture and Horticulture Development Board (AHDB), 2021",
+        "UK Vet Livestock",
+        "European Food Safety Authority (EFSA), 2017",
+        "Leach et al., 2023"
+      ],
+      "takeaway": "A cow only makes milk after giving birth, so dairy cows are made pregnant about once a year. Most are artificially inseminated, give birth after about 9 months, and have their calf taken away, usually within 24 hours (Animal, 2022). She is inseminated again about 6 weeks later and milked for about 10 months, most of it while pregnant again. In the UK, cows leave the herd after about 3.6 lactations, at around 6 years old, culled and usually slaughtered, against a natural lifespan of about 20 years (UK Vet Livestock).",
+      "sayIt": "\"To keep producing milk, a dairy cow has to have a calf every year. The calf is usually taken from her within a day, and she's made pregnant again a couple of months later. After about three or four calves, at around six years old, she's slaughtered. Cows can live to about twenty.\"",
+      "charts": [
+        {
+          "title": "How long a dairy cow lives",
+          "unit": "years",
+          "source": "UK Vet Livestock",
+          "relativeTo": "",
+          "note": "UK average age when cows leave the herd (after about 3.6 lactations) vs reported natural lifespan.",
+          "bars": [
+            {
+              "label": "Natural lifespan",
+              "value": 20,
+              "text": "~20 years",
+              "kind": "other"
+            },
+            {
+              "label": "UK dairy cow (average)",
+              "value": 6,
+              "text": "~6 years",
+              "kind": "animal"
+            },
+            {
+              "label": "US dairy cow (average)",
+              "value": 5,
+              "text": "~5 years",
+              "kind": "animal"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "health-chronic-disease-002",
@@ -3476,6 +3537,154 @@
       "source": null,
       "sourceDistractors": [],
       "explain": "There's no universal legal definition. Estimates use the US concentrated animal feeding operation (CAFO) criteria."
+    },
+    {
+      "id": "ethics-farming-practices-005-q1",
+      "card": "ethics-farming-practices-005",
+      "ask": "Why are dairy cows made pregnant about once a year?",
+      "answer": "Cows only produce milk after giving birth",
+      "distractors": [
+        "Pregnancy improves the taste of the milk",
+        "It's required by food safety law",
+        "To keep the cows calm"
+      ],
+      "level": "core",
+      "source": null,
+      "sourceDistractors": [],
+      "explain": "Like all mammals, cows produce milk after having a calf. To keep them in milk, farms aim for one calf a year (UK average calving interval about 395 days)."
+    },
+    {
+      "id": "ethics-farming-practices-005-q2",
+      "card": "ethics-farming-practices-005",
+      "ask": "On most British dairy farms, when is a calf usually separated from its mother?",
+      "answer": "Within 24 hours of birth",
+      "distractors": [
+        "After about 6 months",
+        "After about 2 months",
+        "After about 2 weeks"
+      ],
+      "level": "core",
+      "source": "Animal (journal), 2022",
+      "sourceDistractors": [
+        "European Food Safety Authority (EFSA), 2017",
+        "UK Agriculture and Horticulture Development Board (AHDB), 2021",
+        "MSD Veterinary Manual"
+      ],
+      "explain": "Separation within 24 hours is routine on many farms; on most British farms it happens in the first day, sometimes immediately after birth."
+    },
+    {
+      "id": "ethics-farming-practices-005-q3",
+      "card": "ethics-farming-practices-005",
+      "ask": "On average, how old are UK dairy cows when they are culled from the herd?",
+      "answer": "About 6 years",
+      "distractors": [
+        "About 2 years",
+        "About 12 years",
+        "About 18 years"
+      ],
+      "level": "core",
+      "source": "UK Vet Livestock",
+      "sourceDistractors": [
+        "Leach et al., 2023",
+        "Farmers Weekly",
+        "European Food Safety Authority (EFSA), 2017"
+      ],
+      "explain": "After about 3.6 lactations, at around 6 years old. Their natural lifespan is reported to be about 20 years, and leaving the herd for old age is rare."
+    },
+    {
+      "id": "ethics-farming-practices-005-q4",
+      "card": "ethics-farming-practices-005",
+      "ask": "How long is a cow pregnant?",
+      "answer": "About 9 months",
+      "distractors": [
+        "About 3 months",
+        "About 6 months",
+        "About 12 months"
+      ],
+      "level": "detail",
+      "source": "UK Agriculture and Horticulture Development Board (AHDB), FAS",
+      "sourceDistractors": [
+        "MSD Veterinary Manual",
+        "UK Vet Livestock",
+        "European Food Safety Authority (EFSA), 2017"
+      ],
+      "explain": "About 280 days, similar to humans."
+    },
+    {
+      "id": "ethics-farming-practices-005-q5",
+      "card": "ethics-farming-practices-005",
+      "ask": "On most UK dairy farms, how soon after giving birth do farmers start trying to get a cow pregnant again?",
+      "answer": "About 6 weeks",
+      "distractors": [
+        "About 6 days",
+        "About 6 months",
+        "About 1 year"
+      ],
+      "level": "detail",
+      "source": "Farmers Weekly",
+      "sourceDistractors": [
+        "Animal (journal), 2022",
+        "UK Agriculture and Horticulture Development Board (AHDB), 2023",
+        "UK Vet Livestock"
+      ],
+      "explain": "The usual 'voluntary waiting period' is 42 days. On average cows are pregnant again about 4 months after calving, and are milked for much of their next pregnancy."
+    },
+    {
+      "id": "ethics-farming-practices-005-q6",
+      "card": "ethics-farming-practices-005",
+      "ask": "For about how many days is a UK dairy cow milked after each calf?",
+      "answer": "About 315 days",
+      "distractors": [
+        "About 30 days",
+        "About 100 days",
+        "About 600 days"
+      ],
+      "level": "detail",
+      "source": "UK Agriculture and Horticulture Development Board (AHDB), 2021",
+      "sourceDistractors": [
+        "European Food Safety Authority (EFSA), 2017",
+        "MSD Veterinary Manual",
+        "Wynnstay"
+      ],
+      "explain": "Average days in milk were 314–315 in 2021, roughly 10 months, followed by a 'dry period' of about 2 months before the next calf."
+    },
+    {
+      "id": "ethics-farming-practices-005-q7",
+      "card": "ethics-farming-practices-005",
+      "ask": "According to EFSA's expert estimate, what share of EU dairy cows are slaughtered in the last third of pregnancy?",
+      "answer": "About 3%",
+      "distractors": [
+        "About 0.1%",
+        "About 30%",
+        "About 60%"
+      ],
+      "level": "detail",
+      "source": "European Food Safety Authority (EFSA), 2017",
+      "sourceDistractors": [
+        "UK Agriculture and Horticulture Development Board (AHDB), 2023",
+        "UK Vet Livestock",
+        "Leach et al., 2023"
+      ],
+      "explain": "The European Food Safety Authority estimated 3% for dairy cows (1.5% for beef cattle). Data are limited, and there is no good figure for earlier stages of pregnancy."
+    },
+    {
+      "id": "ethics-farming-practices-005-q8",
+      "card": "ethics-farming-practices-005",
+      "ask": "In Great Britain in 2024, roughly what share of all cattle and calves slaughtered were born to the dairy herd?",
+      "answer": "Over half",
+      "distractors": [
+        "About 5%",
+        "About 15%",
+        "About a quarter"
+      ],
+      "level": "detail",
+      "source": "UK Agriculture and Horticulture Development Board (AHDB), 2025",
+      "sourceDistractors": [
+        "European Food Safety Authority (EFSA), 2017",
+        "Wynnstay",
+        "MSD Veterinary Manual"
+      ],
+      "explain": "Dairy-born calves (including beef-cross calves bred from dairy cows) now supply most of GB's cattle slaughter, so dairy and beef are closely linked."
     },
     {
       "id": "health-chronic-disease-002-q1",
