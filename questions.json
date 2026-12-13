@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-13 13:27 UTC",
+  "builtAt": "2026-12-13 13:35 UTC",
   "cards": [
     {
       "id": "culture-religion-001",
@@ -248,6 +248,35 @@
       ],
       "takeaway": "A varied plant-based diet can supply every nutrient people need except vitamin B12, which is made by bacteria and must come from fortified foods or a supplement. Protein needs are easily met from beans, lentils, chickpeas, tofu, nuts and seeds. A few nutrients need some planning: iodine, omega-3, calcium, iron and zinc (British Dietetic Association, 2021).",
       "sayIt": "\"Plants cover everything except vitamin B12, which comes from bacteria, so vegans take a supplement or eat fortified foods. Protein is the easy part: beans, lentils, tofu, nuts and seeds.\""
+    },
+    {
+      "id": "health-nutrition-004",
+      "title": "Hormones, pus and additives in cow's milk and plant milks",
+      "type": "fact",
+      "category": "Health",
+      "categoryIcon": "❤️",
+      "subcategory": "Nutrition",
+      "subcategoryIcon": "🥦",
+      "tags": [
+        "health/nutrition"
+      ],
+      "dataYear": 2025,
+      "lastChecked": "2026-12-13",
+      "sources": [
+        "US Department of Agriculture (USDA), 2019",
+        "UK Agriculture and Horticulture Development Board (AHDB), 2026",
+        "Schadt, 2023",
+        "Leach et al., 2023",
+        "Maruyama et al., 2010",
+        "J Dairy Sci, 2016",
+        "American Cancer Society",
+        "World Cancer Research Fund (WCRF), 2018",
+        "European Food Safety Authority (EFSA), 2019",
+        "Open Food Facts",
+        "Patient.info, 2023"
+      ],
+      "takeaway": "Cow's milk naturally contains hormones and white blood cells. Most milk comes from cows that are also pregnant, and milk from cows late in pregnancy has up to 20 times more oestrogen (J Dairy Sci, 2016). Every millilitre also contains somatic cells, mostly white blood cells: about 151,000 per ml on average in Great Britain (AHDB, 2026). Calling it \"pus\" overstates it, and the health effects of the hormones are unproven, but the cell count does reflect how common udder infection (mastitis) is. Plant milks contain additives, but not the ones people fear: a typical oat milk lists oil, an acidity regulator, calcium, salt and vitamins, and no preservatives (Open Food Facts).",
+      "sayIt": "\"Cow's milk always contains some white blood cells from the udder, and natural hormones, because most dairy cows are milked while pregnant. And the 'chemicals' in oat milk are things like calcium, vitamins and a mineral salt that stops it separating.\""
     },
     {
       "id": "health-nutrition-003",
@@ -3813,6 +3842,139 @@
       "source": null,
       "sourceDistractors": [],
       "explain": "Plants contain only non-haem iron, which is absorbed less efficiently. Vitamin C helps."
+    },
+    {
+      "id": "health-nutrition-004-q1",
+      "card": "health-nutrition-004",
+      "ask": "What are the 'somatic cells' counted in cow's milk mostly made up of?",
+      "answer": "White blood cells",
+      "distractors": [
+        "Red blood cells",
+        "Bacteria",
+        "Fat globules"
+      ],
+      "level": "core",
+      "source": "US Department of Agriculture (USDA), 2019",
+      "sourceDistractors": [
+        "European Food Safety Authority (EFSA), 2019",
+        "World Cancer Research Fund (WCRF), 2018",
+        "Open Food Facts"
+      ],
+      "explain": "Mostly white blood cells (immune cells), plus cells from the udder lining. The count rises when the udder is infected (mastitis)."
+    },
+    {
+      "id": "health-nutrition-004-q2",
+      "card": "health-nutrition-004",
+      "ask": "What is the legal maximum somatic cell count for milk in the EU?",
+      "answer": "400,000 cells per ml",
+      "distractors": [
+        "4,000 cells per ml",
+        "40,000 cells per ml",
+        "4 million cells per ml"
+      ],
+      "level": "detail",
+      "source": "US Department of Agriculture (USDA), 2019",
+      "sourceDistractors": [
+        "UK Agriculture and Horticulture Development Board (AHDB), 2026",
+        "European Food Safety Authority (EFSA), 2019",
+        "Leach et al., 2023"
+      ],
+      "explain": "400,000 in the EU, Australia, New Zealand and Canada; 750,000 in the US. The GB average in 2025 was 151,000."
+    },
+    {
+      "id": "health-nutrition-004-q3",
+      "card": "health-nutrition-004",
+      "ask": "Can dairy farmers in the EU inject cows with the artificial growth hormone rBST to boost milk yield?",
+      "answer": "No: it isn't permitted in the EU or Canada",
+      "distractors": [
+        "Yes: it's used on most EU farms",
+        "Yes, but only on organic farms",
+        "No: it's banned everywhere in the world"
+      ],
+      "level": "core",
+      "source": "American Cancer Society",
+      "sourceDistractors": [
+        "UK Agriculture and Horticulture Development Board (AHDB), 2026",
+        "World Cancer Research Fund (WCRF), 2018",
+        "European Food Safety Authority (EFSA), 2019"
+      ],
+      "explain": "rBST was approved in the US in 1993 but isn't permitted in the EU or Canada. Health Canada rejected it because of harm to the cows."
+    },
+    {
+      "id": "health-nutrition-004-q4",
+      "card": "health-nutrition-004",
+      "ask": "Why does cow's milk contain natural oestrogen and progesterone?",
+      "answer": "Most dairy cows are milked while pregnant",
+      "distractors": [
+        "Farmers add hormones to the milk",
+        "The hormones come from the cows' feed",
+        "Pasteurisation creates them"
+      ],
+      "level": "core",
+      "source": "Maruyama et al., 2010",
+      "sourceDistractors": [
+        "Schadt, 2023",
+        "US Department of Agriculture (USDA), 2019",
+        "Patient.info, 2023"
+      ],
+      "explain": "Modern dairy cows keep producing milk through most of pregnancy. Milk from cows late in pregnancy has up to 20 times more oestrogen. Whether this affects people is unclear."
+    },
+    {
+      "id": "health-nutrition-004-q5",
+      "card": "health-nutrition-004",
+      "ask": "What does dipotassium phosphate do in oat milk?",
+      "answer": "Stops it separating or curdling",
+      "distractors": [
+        "Preserves it",
+        "Sweetens it",
+        "Colours it"
+      ],
+      "level": "core",
+      "source": "Open Food Facts",
+      "sourceDistractors": [
+        "US Department of Agriculture (USDA), 2019",
+        "American Cancer Society",
+        "World Cancer Research Fund (WCRF), 2018"
+      ],
+      "explain": "It's an acidity regulator, a mineral salt that keeps the drink stable, especially in hot coffee. EFSA found phosphates safe at normal intakes."
+    },
+    {
+      "id": "health-nutrition-004-q6",
+      "card": "health-nutrition-004",
+      "ask": "According to the World Cancer Research Fund, what is dairy's link with bowel (colorectal) cancer?",
+      "answer": "Dairy probably lowers the risk",
+      "distractors": [
+        "Dairy definitely causes it",
+        "Dairy probably raises the risk",
+        "There is no evidence either way"
+      ],
+      "level": "detail",
+      "source": "World Cancer Research Fund (WCRF), 2018",
+      "sourceDistractors": [
+        "International Agency for Research on Cancer (IARC), 2015",
+        "European Food Safety Authority (EFSA), 2019",
+        "American Cancer Society"
+      ],
+      "explain": "Strong evidence that dairy probably protects against bowel cancer, but limited, suggestive evidence that it may raise prostate cancer risk. WCRF makes no recommendation on dairy either way."
+    },
+    {
+      "id": "health-nutrition-004-q7",
+      "card": "health-nutrition-004",
+      "ask": "In well-recorded dairy herds in England and Scotland, roughly how common was clinical mastitis (udder infection) in 2021?",
+      "answer": "About 21 cases per 100 cows a year",
+      "distractors": [
+        "About 1 case per 100 cows a year",
+        "About 5 cases per 100 cows a year",
+        "About 90 cases per 100 cows a year"
+      ],
+      "level": "detail",
+      "source": "Leach et al., 2023",
+      "sourceDistractors": [
+        "UK Agriculture and Horticulture Development Board (AHDB), 2026",
+        "US Department of Agriculture (USDA), 2019",
+        "Maruyama et al., 2010"
+      ],
+      "explain": "Down from 40 per 100 cows a year in 2012. These were herds with good records, so the national rate may be higher."
     },
     {
       "id": "health-nutrition-003-q1",
