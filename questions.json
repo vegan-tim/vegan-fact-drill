@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-13 14:27 UTC",
+  "builtAt": "2026-12-13 17:20 UTC",
   "cards": [
     {
       "id": "culture-religion-001",
@@ -375,6 +375,34 @@
       ],
       "takeaway": "The World Health Organization's cancer agency classifies processed meat as carcinogenic to humans (Group 1): it causes bowel (colorectal) cancer. Red meat is classified as probably carcinogenic (Group 2A). Every 50 g of processed meat eaten daily raises bowel cancer risk by about 18% (IARC, 2015).",
       "sayIt": "\"The World Health Organization's cancer agency says processed meat like bacon, ham and sausages causes bowel cancer. Eating about 50 grams a day raises your risk by around 18%. Red meat is classed as a probable cause.\""
+    },
+    {
+      "id": "health-nutrition-005",
+      "title": "Bioavailability of nutrients from plants",
+      "type": "fact",
+      "category": "Health",
+      "categoryIcon": "❤️",
+      "subcategory": "Nutrition",
+      "subcategoryIcon": "🥦",
+      "tags": [
+        "health/nutrition"
+      ],
+      "dataYear": 2020,
+      "lastChecked": "2026-12-13",
+      "sources": [
+        "US National Institutes of Health Office of Dietary Supplements (NIH ODS)",
+        "Med J Aust, 2013",
+        "Mariotti & Gardner, 2019",
+        "Herreman et al., 2020",
+        "Heaney & Weaver, 1990",
+        "Weaver, 1999",
+        "Siegenberg et al., 1991",
+        "Hurrell et al., 1999",
+        "Haider et al., 2018",
+        "British Dietetic Association (BDA), 2021"
+      ],
+      "takeaway": "Some nutrients are absorbed less well from plants, but not all, and simple habits close most of the gap. Iron, zinc and protein are generally less bioavailable from plant foods, so vegetarians are advised to eat more iron (about 1.8 times as much) and zinc (NIH ODS). Calcium is the opposite for some greens: kale's calcium is absorbed better than milk's (41% vs 32%) (Heaney & Weaver, 1990). Eating vitamin C with iron-rich meals, soaking, sprouting or fermenting beans and grains, and eating a variety of protein foods all help; B12 must come from fortified foods or a supplement.",
+      "sayIt": "\"Some nutrients, like iron and zinc, are absorbed a bit less well from plants, so it's worth eating plenty of beans, wholegrains and seeds, and having vitamin C with meals. But it's not all one way: the calcium in kale or bok choy is absorbed as well as, or better than, the calcium in milk.\""
     },
     {
       "id": "health-nutrition-001",
@@ -4488,6 +4516,154 @@
         "UN Environment Programme (UNEP), 2020"
       ],
       "explain": "It also advises no more than about three portions of red meat a week (350–500 g cooked weight)."
+    },
+    {
+      "id": "health-nutrition-005-q1",
+      "card": "health-nutrition-005",
+      "ask": "What does 'bioavailability' mean?",
+      "answer": "The share of a nutrient you eat that your body absorbs and can use",
+      "distractors": [
+        "How much of a nutrient a food contains",
+        "How long a nutrient keeps before it degrades",
+        "How many calories a food provides"
+      ],
+      "level": "core",
+      "source": null,
+      "sourceDistractors": [],
+      "explain": "A food can contain plenty of a nutrient that isn't well absorbed, like the calcium in spinach."
+    },
+    {
+      "id": "health-nutrition-005-q2",
+      "card": "health-nutrition-005",
+      "ask": "Do you need to combine plant proteins (like beans and rice) at the same meal to get all the essential amino acids?",
+      "answer": "No: a variety of protein foods over the day is enough",
+      "distractors": [
+        "Yes, or the protein can't be used",
+        "Yes, but only at breakfast",
+        "No, because plants contain no essential amino acids anyway"
+      ],
+      "level": "core",
+      "source": "Med J Aust, 2013",
+      "sourceDistractors": [
+        "US National Institutes of Health Office of Dietary Supplements (NIH ODS)",
+        "Hurrell et al., 1999",
+        "Weaver, 1999"
+      ],
+      "explain": "Most plant proteins contain all essential amino acids, in varying amounts. If you eat enough and vary your protein foods over the day, same-meal combining isn't necessary."
+    },
+    {
+      "id": "health-nutrition-005-q3",
+      "card": "health-nutrition-005",
+      "ask": "How much more iron are vegetarians advised to eat than meat eaters, because plant iron is absorbed less well?",
+      "answer": "About 1.8 times as much",
+      "distractors": [
+        "About the same",
+        "About 1.1 times as much",
+        "About 5 times as much"
+      ],
+      "level": "detail",
+      "source": "US National Institutes of Health Office of Dietary Supplements (NIH ODS)",
+      "sourceDistractors": [
+        "Mariotti & Gardner, 2019",
+        "Heaney & Weaver, 1990",
+        "Haider et al., 2018"
+      ],
+      "explain": "Plants contain only non-haem iron, which is less bioavailable than the haem iron in meat. Eating it with vitamin C helps."
+    },
+    {
+      "id": "health-nutrition-005-q4",
+      "card": "health-nutrition-005",
+      "ask": "Which of these, eaten in the same meal, improves absorption of iron from plant foods?",
+      "answer": "Vitamin C, e.g. peppers, citrus or berries",
+      "distractors": [
+        "A cup of black tea",
+        "A cup of coffee",
+        "A glass of red wine"
+      ],
+      "level": "core",
+      "source": "Siegenberg et al., 1991",
+      "sourceDistractors": [
+        "Herreman et al., 2020",
+        "Med J Aust, 2013",
+        "US National Institutes of Health Office of Dietary Supplements (NIH ODS)"
+      ],
+      "explain": "About 30 mg of vitamin C overcame phytate's effect on iron absorption. Tea, coffee and red wine contain polyphenols that reduce it, so drink them between meals."
+    },
+    {
+      "id": "health-nutrition-005-q5",
+      "card": "health-nutrition-005",
+      "ask": "How does the calcium in kale compare with the calcium in milk for absorption?",
+      "answer": "Kale's calcium is absorbed slightly better (41% vs 32%)",
+      "distractors": [
+        "Kale's calcium is barely absorbed (about 5%)",
+        "Only calcium from milk can be absorbed",
+        "They are absorbed exactly the same"
+      ],
+      "level": "core",
+      "source": "Heaney & Weaver, 1990",
+      "sourceDistractors": [
+        "Hurrell et al., 1999",
+        "Haider et al., 2018",
+        "Siegenberg et al., 1991"
+      ],
+      "explain": "Kale is low in oxalate, so its calcium is well absorbed. Spinach is the opposite: high oxalate, about 5% absorbed."
+    },
+    {
+      "id": "health-nutrition-005-q6",
+      "card": "health-nutrition-005",
+      "ask": "Roughly how much of the plant omega-3 ALA does the body convert into the long-chain forms EPA and DHA?",
+      "answer": "Less than 15%",
+      "distractors": [
+        "About 50%",
+        "About 75%",
+        "Nearly all of it"
+      ],
+      "level": "detail",
+      "source": "US National Institutes of Health Office of Dietary Supplements (NIH ODS)",
+      "sourceDistractors": [
+        "Weaver, 1999",
+        "Med J Aust, 2013",
+        "Mariotti & Gardner, 2019"
+      ],
+      "explain": "Conversion is very limited. Fish get EPA and DHA from algae, so vegans can take algal oil directly."
+    },
+    {
+      "id": "health-nutrition-005-q7",
+      "card": "health-nutrition-005",
+      "ask": "What can reduce the phytates in beans and grains that block zinc and iron absorption?",
+      "answer": "Soaking, sprouting, fermenting or leavening",
+      "distractors": [
+        "Freezing them",
+        "Adding salt",
+        "Eating them raw"
+      ],
+      "level": "detail",
+      "source": "Med J Aust, 2013",
+      "sourceDistractors": [
+        "Heaney & Weaver, 1990",
+        "US National Institutes of Health Office of Dietary Supplements (NIH ODS)",
+        "Herreman et al., 2020"
+      ],
+      "explain": "Sourdough and yeast-leavened breads, sprouts and presoaked beans improve zinc absorption. Vegetarians also adapt by absorbing more zinc, and show no greater risk of zinc deficiency."
+    },
+    {
+      "id": "health-nutrition-005-q8",
+      "card": "health-nutrition-005",
+      "ask": "Which plant protein scores highest for protein quality (DIAAS), close to animal proteins?",
+      "answer": "Soy",
+      "distractors": [
+        "Wheat",
+        "Rice",
+        "Oats"
+      ],
+      "level": "detail",
+      "source": "Herreman et al., 2020",
+      "sourceDistractors": [
+        "Siegenberg et al., 1991",
+        "Weaver, 1999",
+        "US National Institutes of Health Office of Dietary Supplements (NIH ODS)"
+      ],
+      "explain": "Soy (about 0.84–0.89) scores well; wheat about 0.45. Pea, potato and soy proteins complement other plant proteins, so mixtures score higher."
     },
     {
       "id": "health-nutrition-001-q1",
