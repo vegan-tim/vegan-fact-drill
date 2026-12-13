@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-13 14:00 UTC",
+  "builtAt": "2026-12-13 14:09 UTC",
   "cards": [
     {
       "id": "culture-religion-001",
@@ -3685,6 +3685,135 @@
         "MSD Veterinary Manual"
       ],
       "explain": "Dairy-born calves (including beef-cross calves bred from dairy cows) now supply most of GB's cattle slaughter, so dairy and beef are closely linked."
+    },
+    {
+      "id": "ethics-farming-practices-005-q9",
+      "card": "ethics-farming-practices-005",
+      "ask": "Which order matches a dairy cow's yearly cycle?",
+      "answer": "Inseminated → pregnant ~9 months → calf removed → milked ~10 months, inseminated again during it",
+      "distractors": [
+        "Calf removed → inseminated → milked ~2 months → pregnant ~9 months",
+        "Milked ~10 months → inseminated → calf stays with her → pregnant ~3 months",
+        "Pregnant ~9 months → milked ~10 months → calf removed → inseminated once in her life"
+      ],
+      "level": "core",
+      "source": null,
+      "sourceDistractors": [],
+      "explain": "She gives birth, her calf is usually taken within a day, breeding starts again about 6 weeks later, and she's milked for about 10 months, most of it while pregnant again. Then a ~2-month dry period and the next calf."
+    },
+    {
+      "id": "ethics-farming-practices-005-q10",
+      "card": "ethics-farming-practices-005",
+      "ask": "How many calves does a typical UK dairy cow have before she is culled?",
+      "answer": "About 3 or 4",
+      "distractors": [
+        "Just 1",
+        "About 8 to 10",
+        "About 15"
+      ],
+      "level": "core",
+      "source": "UK Vet Livestock",
+      "sourceDistractors": [
+        "UK Agriculture and Horticulture Development Board (AHDB), 2021",
+        "MSD Veterinary Manual",
+        "European Food Safety Authority (EFSA), 2017"
+      ],
+      "explain": "UK cows leave the herd after about 3.6 lactations (one lactation per calf), at around 6 years old."
+    },
+    {
+      "id": "ethics-farming-practices-005-q11",
+      "card": "ethics-farming-practices-005",
+      "ask": "What is the reported natural lifespan of a cow?",
+      "answer": "About 20 years",
+      "distractors": [
+        "About 6 years",
+        "About 10 years",
+        "About 40 years"
+      ],
+      "level": "core",
+      "source": "UK Vet Livestock",
+      "sourceDistractors": [
+        "Leach et al., 2023",
+        "UK Agriculture and Horticulture Development Board (AHDB), 2023",
+        "Wynnstay"
+      ],
+      "explain": "About 20 years is the commonly cited natural lifespan, but UK dairy cows are culled at around 6."
+    },
+    {
+      "id": "ethics-farming-practices-005-q12",
+      "card": "ethics-farming-practices-005",
+      "ask": "At what age is a dairy heifer usually inseminated for the first time?",
+      "answer": "About 13–15 months",
+      "distractors": [
+        "About 3–5 months",
+        "About 3 years",
+        "About 5 years"
+      ],
+      "level": "detail",
+      "source": "Wynnstay",
+      "sourceDistractors": [
+        "European Food Safety Authority (EFSA), 2017",
+        "UK Vet Livestock",
+        "UK Agriculture and Horticulture Development Board (AHDB), 2021"
+      ],
+      "explain": "To calve at the industry target of 24 months, heifers must be in calf by about 15 months. In practice most UK heifers calve later than 24 months."
+    },
+    {
+      "id": "ethics-farming-practices-005-q13",
+      "card": "ethics-farming-practices-005",
+      "ask": "On average, about how long after giving birth is a UK dairy cow pregnant again?",
+      "answer": "About 4 months",
+      "distractors": [
+        "About 1 week",
+        "About 1 year",
+        "About 2 years"
+      ],
+      "level": "detail",
+      "source": "UK Agriculture and Horticulture Development Board (AHDB), 2023",
+      "sourceDistractors": [
+        "Animal (journal), 2022",
+        "MSD Veterinary Manual",
+        "Leach et al., 2023"
+      ],
+      "explain": "My arithmetic: the UK average calving interval (~395 days) minus ~280 days of pregnancy is about 115 days. Breeding starts at about 6 weeks, but it often takes a few attempts."
+    },
+    {
+      "id": "ethics-farming-practices-005-q14",
+      "card": "ethics-farming-practices-005",
+      "ask": "In Great Britain, dairy-breed male calves reared for beef are slaughtered at an average age of about…",
+      "answer": "22 months",
+      "distractors": [
+        "4 days",
+        "6 years",
+        "10 years"
+      ],
+      "level": "detail",
+      "source": "UK Agriculture and Horticulture Development Board (AHDB), 2025",
+      "sourceDistractors": [
+        "DairyNZ, 2021",
+        "UK Vet Livestock",
+        "European Food Safety Authority (EFSA), 2017"
+      ],
+      "explain": "671 days on average in 2024 (prime cattle aged 12–29 months). Those reared for veal are slaughtered under 8 months; in New Zealand most surplus calves are slaughtered at about 4 days old."
+    },
+    {
+      "id": "ethics-farming-practices-005-q15",
+      "card": "ethics-farming-practices-005",
+      "ask": "What share of dairy semen sold in Great Britain is 'sexed' to produce mostly female calves?",
+      "answer": "84%",
+      "distractors": [
+        "4%",
+        "24%",
+        "100%"
+      ],
+      "level": "detail",
+      "source": "UK Agriculture and Horticulture Development Board (AHDB), 2025",
+      "sourceDistractors": [
+        "MSD Veterinary Manual",
+        "Wynnstay",
+        "Leach et al., 2023"
+      ],
+      "explain": "Sexed semen has cut dairy bull calf births in GB by 65% in 10 years. Most remaining calves not kept for milk are bred as beef crosses."
     },
     {
       "id": "health-chronic-disease-002-q1",
