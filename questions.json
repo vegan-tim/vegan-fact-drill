@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-13 17:20 UTC",
+  "builtAt": "2026-12-30 15:00 UTC",
   "cards": [
     {
       "id": "culture-religion-001",
@@ -337,6 +337,43 @@
       ]
     },
     {
+      "id": "ethics-farming-practices-006",
+      "title": "The wool industry and sheep welfare",
+      "type": "fact",
+      "category": "Ethics",
+      "categoryIcon": "🐾",
+      "subcategory": "Farming practices",
+      "subcategoryIcon": "🏭",
+      "tags": [
+        "ethics/farming-practices"
+      ],
+      "dataYear": 2025,
+      "lastChecked": "2026-12-30",
+      "sources": [
+        "Jackson et al., 2020",
+        "SPCA New Zealand",
+        "Guinness World Records",
+        "Oklahoma State University",
+        "Farming Connect, 2024",
+        "Royal Society for the Prevention of Cruelty to Animals (RSPCA)",
+        "Meat & Livestock Australia (MLA), 2025",
+        "Woolaston, 2013",
+        "Countryfile",
+        "FOUR PAWS",
+        "UK Agriculture and Horticulture Development Board (AHDB), 2025",
+        "RSPCA Australia, 2025",
+        "RSPCA Australia, 2023",
+        "NSW Department of Education",
+        "Mecardo, 2026",
+        "New Zealand regulations, 2018",
+        "Defra, 2026",
+        "Scottish Government",
+        "RSPCA Australia, 2019"
+      ],
+      "takeaway": "Wild sheep shed their coats every year. Modern woolly sheep were bred to grow wool non-stop, so they now depend on shearing (Jackson et al., 2020). Wool and meat come from the same animals. In the UK, wool is a by-product of meat production and is often worth little more than the cost of shearing (Farming Connect, 2024). Merino ewes kept for wool are usually culled at around 5–7 years, about half of a sheep's 10–12-year natural lifespan. In Australia, about 10 million Merino lambs a year are mulesed, a procedure in which skin is cut from around the tail. It is legal in every state, and pain relief is compulsory only in Victoria (RSPCA Australia, 2023).",
+      "sayIt": "\"Sheep didn't evolve to need shearing. Wild sheep shed their coats every spring. We bred today's sheep to grow wool non-stop, so now they need us to remove it. That's a good reason to look after the sheep who already exist, but not a reason to keep breeding more. And wool sheep still end up at the slaughterhouse. Once their wool drops off, at about half their natural lifespan, they're sold for meat.\""
+    },
+    {
       "id": "health-chronic-disease-002",
       "title": "Plant-based diets and heart disease",
       "type": "fact",
@@ -487,6 +524,7 @@
       "lastChecked": "2026-11-15",
       "sources": [
         "Watanabe & Bito, 2017",
+        "González-Montaña et al., 2020",
         "British Dietetic Association (BDA), 2021"
       ],
       "takeaway": "Vitamin B12 is made only by bacteria and other microbes, not by plants or animals (Watanabe & Bito, 2017). Animals are a middle step: cattle and sheep get B12 from bacteria in their gut, which need cobalt to make it, and farmed animals are often given cobalt supplements for this reason (González-Montaña et al., 2020). Vegans go straight to the source: fortified foods at least twice a day, or a supplement of 10 micrograms daily or 2,000 micrograms weekly (British Dietetic Association, 2021).",
@@ -712,6 +750,7 @@
         "Wynes & Nicholas, 2017",
         "Scarborough et al., 2023",
         "Our World in Data, 2024",
+        "Gössling & Humpe, 2020",
         "Poore & Nemecek, 2018"
       ],
       "takeaway": "For one person, going vegan saves roughly 0.8–0.9 tonnes of CO₂eq a year: one of the highest-impact changes an individual can make, about four times more than recycling. Giving up a car (about 2 tonnes) or one long-haul return flight (about 1.7 tonnes) saves more (Ivanova et al., 2020).  For the world, the picture reverses. Only about 11% of people fly in a year, and aviation causes about 2.5% of global CO₂ emissions. Everyone eats, and the food system causes about a third of all emissions. If everyone went plant-based, the saving would be around 6 to 7 times what we'd save if all flying stopped. 🧮",
@@ -1791,7 +1830,6 @@
         "British Dietetic Association (BDA), 2021",
         "Dinu et al., 2017",
         "Tong et al., 2019",
-        "Hevia-Larraín et al., 2021",
         "Tong et al., 2020"
       ],
       "takeaway": "Taking someone's experience seriously matters, but the evidence shows well-planned plant-based diets are healthy, and the usual problems (low B12, eating too little) are fixable.",
@@ -1876,7 +1914,6 @@
       "sources": [
         "British Dietetic Association (BDA), 2021",
         "Academy of Nutrition and Dietetics, 2025",
-        "Hevia-Larraín et al., 2021",
         "Our World in Data, 2021",
         "Springmann et al., 2021"
       ],
@@ -1965,6 +2002,7 @@
       "lastChecked": "2026-12-12",
       "sources": [
         "Watanabe & Bito, 2017",
+        "González-Montaña et al., 2020",
         "NHS",
         "British Dietetic Association (BDA), 2021"
       ],
@@ -2270,7 +2308,6 @@
         "Poore & Nemecek, 2018",
         "Cassidy et al., 2013",
         "Hao et al., 2026",
-        "Råberg et al., 2018",
         "Cormack et al., 2003"
       ],
       "takeaway": "Manure's nutrients come from the crops the animals ate, so animals pass nutrients on rather than creating them. Most crop nitrogen already comes from synthetic fertiliser, not manure, and legumes, green manures and compost can supply more. A plant-based world would also need far fewer crops.",
@@ -4327,6 +4364,241 @@
         "Leach et al., 2023"
       ],
       "explain": "Sexed semen has cut dairy bull calf births in GB by 65% in 10 years. Most remaining calves not kept for milk are bred as beef crosses."
+    },
+    {
+      "id": "ethics-farming-practices-006-q1",
+      "card": "ethics-farming-practices-006",
+      "ask": "What do wild sheep, such as mouflon, do with their coats?",
+      "answer": "Shed them every year",
+      "distractors": [
+        "Grow them continuously until shorn",
+        "Never grow a winter coat",
+        "Shed them only once, as lambs"
+      ],
+      "level": "core",
+      "source": "Jackson et al., 2020",
+      "sourceDistractors": [
+        "SPCA New Zealand",
+        "Mecardo, 2026",
+        "Defra, 2026"
+      ],
+      "explain": "Wild sheep and many primitive breeds have two coats, and both are shed annually. Breeding for wool led to fleeces that grow continuously, which is why today's woolly sheep need shearing."
+    },
+    {
+      "id": "ethics-farming-practices-006-q2",
+      "card": "ethics-farming-practices-006",
+      "ask": "Why do most modern sheep breeds need shearing?",
+      "answer": "They were bred to grow wool continuously instead of shedding it",
+      "distractors": [
+        "Sheep have always needed humans to remove their wool",
+        "Shearing makes wool grow back healthier",
+        "It's required by law in most countries"
+      ],
+      "level": "core",
+      "source": null,
+      "sourceDistractors": [],
+      "explain": "Selective breeding since the Bronze Age produced fleeces that keep growing. Unshorn, these sheep risk flystrike, heat stroke and mobility problems, a need created by breeding."
+    },
+    {
+      "id": "ethics-farming-practices-006-q3",
+      "card": "ethics-farming-practices-006",
+      "ask": "In the UK, how is wool usually described within sheep farming?",
+      "answer": "A by-product of meat (or milk) production",
+      "distractors": [
+        "The main reason sheep are farmed",
+        "A highly profitable second income",
+        "A product only of specialist wool breeds"
+      ],
+      "level": "core",
+      "source": "Farming Connect, 2024",
+      "sourceDistractors": [
+        "Meat & Livestock Australia (MLA), 2025",
+        "Guinness World Records",
+        "RSPCA Australia, 2023"
+      ],
+      "explain": "Shearing is done mainly for welfare, and wool prices are so low (about 20p/kg for some grades in 2022, against shearing costs of about £1.65 a ewe) that farms often barely break even on it."
+    },
+    {
+      "id": "ethics-farming-practices-006-q4",
+      "card": "ethics-farming-practices-006",
+      "ask": "What happens to Merino ewes kept for wool once their productivity declines?",
+      "answer": "They're culled and sold for slaughter, usually at about 5–7 years",
+      "distractors": [
+        "They retire on the farm until they die naturally",
+        "They're kept for wool until about 15 years old",
+        "They're released onto common land"
+      ],
+      "level": "core",
+      "source": null,
+      "sourceDistractors": [],
+      "explain": "Industry analysis puts the optimal Merino flock at 5–6 age groups of ewes, so most leave at about 6–7 years and are sold for meat. Sheep can live about 10–12 years."
+    },
+    {
+      "id": "ethics-farming-practices-006-q5",
+      "card": "ethics-farming-practices-006",
+      "ask": "Roughly what is the natural lifespan of a domestic sheep?",
+      "answer": "About 10–12 years",
+      "distractors": [
+        "About 3–4 years",
+        "About 6–7 years",
+        "About 25–30 years"
+      ],
+      "level": "core",
+      "source": "Countryfile",
+      "sourceDistractors": [
+        "Mecardo, 2026",
+        "Defra, 2026",
+        "Scottish Government"
+      ],
+      "explain": "A commonly cited 10–12 years (sometimes up to 20). Farmed ewes often last 5–6 years, and most lambs are slaughtered at 10 weeks to 6 months."
+    },
+    {
+      "id": "ethics-farming-practices-006-q6",
+      "card": "ethics-farming-practices-006",
+      "ask": "What is mulesing?",
+      "answer": "Cutting skin from around a lamb's rear and tail to prevent flystrike",
+      "distractors": [
+        "Shearing a lamb for the first time",
+        "Clipping wool from a sheep's face",
+        "Dipping sheep in insecticide"
+      ],
+      "level": "core",
+      "source": "RSPCA Australia, 2025",
+      "sourceDistractors": [
+        "Jackson et al., 2020",
+        "Farming Connect, 2024",
+        "Woolaston, 2013"
+      ],
+      "explain": "Crescent-shaped flaps of skin are cut from around the breech and tail of Merino lambs, usually at 6–10 weeks old, without anaesthetic beforehand."
+    },
+    {
+      "id": "ethics-farming-practices-006-q7",
+      "card": "ethics-farming-practices-006",
+      "ask": "About how many Merino lambs are mulesed in Australia each year?",
+      "answer": "About 10 million",
+      "distractors": [
+        "About 10,000",
+        "About 500,000",
+        "About 100 million"
+      ],
+      "level": "detail",
+      "source": "RSPCA Australia, 2023",
+      "sourceDistractors": [
+        "Mecardo, 2026",
+        "Meat & Livestock Australia (MLA), 2025",
+        "Oklahoma State University"
+      ],
+      "explain": "RSPCA Australia estimates around 10 million Merino lambs a year. Pain relief is compulsory only in Victoria."
+    },
+    {
+      "id": "ethics-farming-practices-006-q8",
+      "card": "ethics-farming-practices-006",
+      "ask": "Which country banned mulesing in 2018, even when done by a vet with pain relief?",
+      "answer": "New Zealand",
+      "distractors": [
+        "Australia",
+        "United Kingdom",
+        "South Africa"
+      ],
+      "level": "detail",
+      "source": null,
+      "sourceDistractors": [],
+      "explain": "New Zealand's Animal Welfare (Care and Procedures) Regulations prohibited mulesing from 1 October 2018. It remains legal in every Australian state."
+    },
+    {
+      "id": "ethics-farming-practices-006-q9",
+      "card": "ethics-farming-practices-006",
+      "ask": "Why are Merino sheep especially prone to flystrike?",
+      "answer": "They were bred for wrinkly skin, which traps urine and faeces",
+      "distractors": [
+        "They have no wool on their legs",
+        "They're kept mostly indoors",
+        "Their wool repels insect sprays"
+      ],
+      "level": "detail",
+      "source": "NSW Department of Education",
+      "sourceDistractors": [
+        "UK Agriculture and Horticulture Development Board (AHDB), 2025",
+        "Countryfile",
+        "Defra, 2026"
+      ],
+      "explain": "Wrinkles were selected to increase skin area and so wool yield. Soiled wrinkles around the tail attract blowflies, whose maggots eat into the skin."
+    },
+    {
+      "id": "ethics-farming-practices-006-q10",
+      "card": "ethics-farming-practices-006",
+      "ask": "Of Australian Merino wool sold at auction in early 2025–26, roughly what share was declared non-mulesed (or from farms that had stopped mulesing)?",
+      "answer": "About a fifth (21%)",
+      "distractors": [
+        "About 2%",
+        "About half (50%)",
+        "Almost all (95%)"
+      ],
+      "level": "detail",
+      "source": "Mecardo, 2026",
+      "sourceDistractors": [
+        "RSPCA Australia, 2019",
+        "Jackson et al., 2020",
+        "SPCA New Zealand"
+      ],
+      "explain": "21% non-mulesed or ceased, 48% mulesed with pain relief, and 30% undeclared or mulesed (AWEX auction declarations, July–December sales)."
+    },
+    {
+      "id": "ethics-farming-practices-006-q11",
+      "card": "ethics-farming-practices-006",
+      "ask": "How are most UK lambs castrated and tail-docked?",
+      "answer": "With a tight rubber ring, usually without pain relief",
+      "distractors": [
+        "Surgically by a vet under anaesthetic",
+        "With a laser under local anaesthetic",
+        "They aren't: both are banned in the UK"
+      ],
+      "level": "detail",
+      "source": "Defra, 2026",
+      "sourceDistractors": [
+        "Mecardo, 2026",
+        "Countryfile",
+        "Guinness World Records"
+      ],
+      "explain": "Defra says rubber-ring castration and tail docking, typically done without anaesthesia or analgesia, cause significant acute and chronic pain. UK law allows it without anaesthetic in the first week of life."
+    },
+    {
+      "id": "ethics-farming-practices-006-q12",
+      "card": "ethics-farming-practices-006",
+      "ask": "How are professional shearers usually paid?",
+      "answer": "Per sheep shorn, up to about 200 a day",
+      "distractors": [
+        "A fixed salary regardless of numbers",
+        "By the weight of wool sold",
+        "By the hour, capped at 20 sheep a day"
+      ],
+      "level": "detail",
+      "source": "RSPCA Australia, 2019",
+      "sourceDistractors": [
+        "Farming Connect, 2024",
+        "Meat & Livestock Australia (MLA), 2025",
+        "Defra, 2026"
+      ],
+      "explain": "Pay per head means about 2–3 minutes per sheep. Shearing is an acute stressor for sheep, and cuts are inevitable; deep ones are usually stitched by the shearer."
+    },
+    {
+      "id": "ethics-farming-practices-006-q13",
+      "card": "ethics-farming-practices-006",
+      "ask": "'Chris', a Merino found near Canberra in 2015 after years unshorn, carried how much wool?",
+      "answer": "About 41 kg",
+      "distractors": [
+        "About 5 kg",
+        "About 12 kg",
+        "About 90 kg"
+      ],
+      "level": "detail",
+      "source": "Guinness World Records",
+      "sourceDistractors": [
+        "RSPCA Australia, 2025",
+        "Woolaston, 2013",
+        "Scottish Government"
+      ],
+      "explain": "41.1 kg, a world record; a typical fleece is about 5 kg. It shows how dependent woolly breeds have become on shearing, a dependence created by breeding."
     },
     {
       "id": "health-chronic-disease-002-q1",
